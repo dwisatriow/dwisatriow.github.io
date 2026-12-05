@@ -889,6 +889,13 @@ html {
   }
 }
 
+.project-tile.project-tile--ruang .project-img img {
+  object-fit: contain;
+  object-position: center top;
+  // Continue the screenshot's sidebar and canvas into the space below it.
+  background: linear-gradient(to right, #f8fafc 17.2%, #fff 17.2%);
+}
+
 .project-desc-container {
   display: flex;
   flex-direction: column;
