@@ -155,6 +155,40 @@ a {
 }
 
 .project-links, .profile-links { display: flex; gap: 0 1.1rem; flex-wrap: wrap; }
+
+#archive { padding-bottom: clamp(2rem, 5vw, 4rem); }
+
+.archive {
+  border-top: 1px solid $rule;
+
+  > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    padding-block: 1.25rem;
+    font-family: 'Amatic SC', 'Arial Narrow', sans-serif;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+    &::before {
+      content: "→";
+      font-size: 0.7em;
+      transition: transform 150ms ease;
+    }
+  }
+
+  &[open] > summary::before { transform: rotate(90deg); }
+
+  .project {
+    padding-block: clamp(1.25rem, 3vw, 2rem);
+    h3 { font-size: clamp(1.8rem, 3.5vw, 2.25rem); }
+  }
+}
 #about { background: $wash; }
 
 .section-inner {
@@ -237,4 +271,5 @@ footer {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .archive > summary::before { transition: none; }
 }
