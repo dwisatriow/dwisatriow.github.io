@@ -26,7 +26,7 @@ h2 {
 h3 {
   font-size: clamp(2.15rem, 4vw, 2.75rem); }
 
-p {
+p, dl, dd {
   margin: 0; }
 
 button, input, textarea {
@@ -227,6 +227,21 @@ a {
 
 #about {
   background: #dce7ef; }
+  #about .about-inner {
+    padding-block: clamp(3rem, 6vw, 5rem); }
+  #about h2 + p {
+    max-width: 57ch;
+    margin-top: 0.75rem; }
+  #about p {
+    text-wrap: pretty; }
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem; }
+  .skills dt {
+    font-weight: 600; }
 
 .section-inner {
   display: grid;

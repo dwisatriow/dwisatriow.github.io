@@ -30,7 +30,7 @@ h1, h2, h3, #home-link {
 h1 { font-size: clamp(3.6rem, 7vw, 5.75rem); }
 h2 { font-size: clamp(2.5rem, 5vw, 3.25rem); }
 h3 { font-size: clamp(2.15rem, 4vw, 2.75rem); }
-p { margin: 0; }
+p, dl, dd { margin: 0; }
 button, input, textarea { font: inherit; }
 button { cursor: pointer; }
 [hidden] { display: none !important; }
@@ -198,7 +198,22 @@ a {
     h3 { font-size: clamp(1.8rem, 3.5vw, 2.25rem); }
   }
 }
-#about { background: $wash; }
+#about {
+  background: $wash;
+
+  .about-inner { padding-block: clamp(3rem, 6vw, 5rem); }
+  h2 + p { max-width: 57ch; margin-top: 0.75rem; }
+  p { text-wrap: pretty; }
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+
+  dt { font-weight: 600; }
+}
 
 .section-inner {
   display: grid;
