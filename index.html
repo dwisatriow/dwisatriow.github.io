@@ -16,7 +16,9 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dwi Satrio W. - Front-end Developer</title>
+  <title>Dwi Satrio W. — Software Engineer</title>
+
+  <meta name="description" content="Selected work by Rio, a software engineer in Depok specializing in frontend development and exploring full-stack development and UI/UX design." />
 
   <!-- Favicon -->
   <link rel="apple-touch-icon" sizes="180x180" href="icon/apple-touch-icon.png" />
@@ -33,477 +35,183 @@
     href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Dosis:wght@300;400;500&display=swap"
     rel="stylesheet" />
 
-  <!-- Iconify -->
-  <script src="https://code.iconify.design/1/1.0.6/iconify.min.js"></script>
-
   <!-- Stylesheet -->
   <link href="./styles/style.css" type="text/css" rel="stylesheet" />
 
   <!-- Script -->
-  <script src="./js/main.js"></script>
+  <script defer src="./js/main.js"></script>
 </head>
 
 <body>
-  <!-- Navbar -->
-  <div id="header-container">
-    <header id="header">
-      <h1><a id="home-link" href="#hero-section">DWISATRIOW</a></h1>
-      <button id="close-button" class="hidden">
-        <span id="close-icon" class="iconify" data-inline="false" data-icon="clarity:window-close-line"></span>
-      </button>
-      <button id="menu-button">
-        <span id="menu-icon" class="iconify" data-inline="false" data-icon="majesticons:menu-alt-line"></span>
-      </button>
-      <nav id="navbar" class="navbarClosed">
-        <ul>
-          <li><a class="nav-link" href="#about">About</a></li>
-          <li><a class="nav-link" href="#projects">Portfolio</a></li>
-          <li><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+  <header id="header">
+    <div class="container header-inner">
+      <a id="home-link" href="#hero-section">DWISATRIOW</a>
+      <button type="button" id="menu-button" aria-controls="navbar" aria-expanded="false" hidden>Menu</button>
+      <nav id="navbar" aria-label="Main navigation">
+        <a href="#projects">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
-  </div>
+    </div>
+  </header>
 
   <main>
-    <!-- Hero -->
-    <div id="hero-section">
-      <img src="./images/rios_avatar_icon.svg" />
-      <div id="introduction">
-        <h1>Hi, I'm Rio<span>_</span></h1>
-        <h2>A Front-end Developer</h2>
-      </div>
-    </div>
-
-    <!-- About -->
-    <div id="about">
-      <div id="about-me">
-        <h2>About Me</h2>
-        <p>
-          Hello! I'm Rio, a frontend developer residing in Depok, Indonesia. I have 3 years of experience in web
-          development and I specialize in frontend development using React.js and Next.js. My interests span from web
-          development to
-          UI/UX design. In my spare time, I enjoy reading books and working on coding projects to enhance my skills.
-        </p><br />
-        <p>My interest in programming began during my college years as an Electrical Engineering student. I started
-          learning web development in 2019 and have since worked on several professional projects.</p>
-      </div>
-      <div id="skills">
-        <h2>Skills</h2>
-        <div id="skills-tiles">
-          <div class="skill-tile">
-            <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-            <p>HTML</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify css-icon" data-inline="false" data-icon="bx:bxl-css3"></span>
-            <p>CSS</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify tailwind-icon" data-inline="false" data-icon="simple-icons:tailwindcss"></span>
-            <p>Tailwind CSS</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify js-icon" data-inline="false" data-icon="bx:bxl-javascript"></span>
-            <p>JavaScript</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify ts-icon" data-inline="false" data-icon="bxl-typescript"></span>
-            <p>TypeScript</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify react-icon" data-inline="false" data-icon="akar-icons:react-fill"></span>
-            <p>React.js</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify next-icon" data-inline="false" data-icon="file-icons:nextjs"></span>
-            <p>Next.js</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify redux-icon" data-inline="false" data-icon="akar-icons:redux-fill"></span>
-            <p>Redux</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify vue-icon" data-inline="false" data-icon="akar-icons:vue-fill"></span>
-            <p>Vue.js</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify node-icon" data-inline="false" data-icon="mdi:nodejs"></span>
-            <p>Node.js</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify sql-icon" data-inline="false" data-icon="hugeicons:sql"></span>
-            <p>SQL</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify nosql-icon" data-inline="false" data-icon="bxl:mongodb"></span>
-            <p>NoSQL</p>
-          </div>
-
-          <div class="skill-tile">
-            <span class="iconify vscode-icon" data-inline="false" data-icon="mdi:microsoft-visual-studio-code"></span>
-            <p>VS Code</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify git-icon" data-inline="false" data-icon="cib:git"></span>
-            <p>Git</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify linux-icon" data-inline="false" data-icon="mdi:linux"></span>
-            <p>Linux OS</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify figma-icon" data-inline="false" data-icon="cib:figma"></span>
-            <p>Figma</p>
-          </div>
-          <div class="skill-tile">
-            <span class="iconify inkscape-icon" data-inline="false" data-icon="file-icons:inkscape"></span>
-            <p>Inkscape</p>
-          </div>
+    <section id="hero-section" aria-labelledby="role" tabindex="-1">
+      <div class="container hero-inner">
+        <img class="portrait" src="./images/rios_avatar_icon.svg" width="164" height="164" alt="" />
+        <div>
+          <p class="greeting">Hi, I’m Rio.</p>
+          <h1 id="role">I build calm, useful software.</h1>
+          <p class="intro">Software engineer specializing in frontend development, taking on full-stack work and exploring UI/UX design.</p>
+          <a class="work-link" href="#projects">View selected work <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-    </div>
+    </section>
 
-
-    <!-- Portfolio -->
-    <div id="projects">
-      <div id="projects-intro">
-        <h2>Portfolio</h2>
-        <p>Here are some of my projects I’ve worked on recently.</p>
-      </div>
-
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/pomodoro-timer.png" />
+    <section id="projects" class="container" aria-labelledby="work-title" tabindex="-1">
+      <h2 id="work-title">Selected work</h2>
+      <article class="project">
+        <div class="project-image ruang-preview">
+          <img src="./images/project-tile-img/ruang.png" width="2000" height="1167"
+            alt="Ruang’s Tasks view shows due dates and groups actions under projects like Plan Weekend Trip and areas like Personal." />
         </div>
+        <div class="project-story">
+          <h3>Ruang</h3>
+          <p>Ruang is a calm productivity app for managing tasks — a second brain to declutter your mind. Capture a task in the inbox, then organize it into a project or an area. One search finds tasks, projects, and areas when you’re ready to pick them up again.</p>
+          <p class="stack">React Router · Cloudflare Workers · D1</p>
+          <a href="https://ruangflow.com" target="_blank" rel="noopener">Visit Ruang <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
 
-        <div class="project-desc-container">
-          <h3 class="project-name">Pomodoro Timer</h3>
-          <p class="project-desc">
-            Break down your work with an easy to use pomodoro technique timer.
-            Built with React and Tailwind CSS.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/pomodoro-timer/" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify tailwind-icon" data-inline="false" data-icon="simple-icons:tailwindcss"></span>
-              <span class="iconify react-icon" data-inline="false" data-icon="mdi:react"></span>
+    <section id="experience" tabindex="-1" aria-labelledby="experience-title">
+      <div class="container experience-inner">
+        <h2 id="experience-title">Experience</h2>
+
+        <article class="role">
+          <div class="role-head">
+            <h3>Frontend Developer</h3>
+            <p class="role-dates">Sep 2022 – Apr 2025</p>
+          </div>
+          <p class="role-company">PT Mitra Integrasi Informatika — site: PT Jasa Marga, Jakarta Timur</p>
+          <ul>
+            <li>Built frontend functionality for a production GIS-based asset maintenance platform in Next.js, React, and TypeScript, used by an internal division and external maintenance contractors.</li>
+            <li>Built core frontend infrastructure for multi-service API integration, authentication, state management, shared API types, and reusable components.</li>
+            <li>Developed GIS features with React Leaflet and Mapbox — interactive maps, asset visualization, popups, and basemap switching — plus features for an audit monitoring application with authenticated data and document workflows.</li>
+          </ul>
+        </article>
+
+        <article class="role">
+          <div class="role-head">
+            <h3>Web Developer</h3>
+            <p class="role-dates">Jun 2021 – Aug 2022</p>
+          </div>
+          <p class="role-company">PT Geonet Infomedia, Jakarta Selatan</p>
+          <ul>
+            <li>Owned the second iteration of a legacy construction monitoring system end-to-end, developing features across a PHP/PostgreSQL backend and jQuery frontend — tender workflows, project monitoring and verification, reporting, drill-down charts, and print/export.</li>
+            <li>Built a Node.js service that retrieved LPSE procurement data, normalized inconsistent values, and upserted records into PostgreSQL, with hourly synchronization across tender and non-tender datasets.</li>
+            <li>Developed frontend fixes and integrations for a GIS network information system using the ArcGIS JavaScript API and jQuery, covering filters, dashboard summaries, comparison popups, spatial queries, and data export.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="archive" class="container" aria-labelledby="archive-summary">
+      <details class="archive">
+        <summary id="archive-summary">Archived learning projects</summary>
+
+        <article class="project">
+          <div class="project-image">
+            <img src="./images/project-tile-img/markdown-previewer.png" width="1104" height="682" loading="lazy"
+              alt="Markdown source on the left and the corresponding formatted headings, links, and code on the right." />
+          </div>
+          <div class="project-story">
+            <h3>Markdown Previewer</h3>
+            <p>A side-by-side editor for learning Markdown. Type in the editor on the left and the formatted page updates on the right as you type, so you can see what each heading, link, and code block does.</p>
+            <p class="stack">React · Sass</p>
+            <div class="project-links">
+              <a href="https://dwisatriow.github.io/markdown-previewer/" target="_blank" rel="noopener">Open Markdown Previewer <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/dwisatriow/markdown-previewer" target="_blank" rel="noopener" aria-label="Markdown Previewer source code">Source code</a>
             </div>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/pomodoro-timer" target="_blank">&lt; source
-              code &gt;</a>
-          </p>
-        </div>
-      </div>
+        </article>
 
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/arabic-for-kids.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Arabic for Kids</h3>
-          <p class="project-desc">
-            Learn arabic in fun and easy way for kids. Built with React and
-            Sass.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/arabic-for-kids/" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify react-icon" data-inline="false" data-icon="mdi:react"></span>
+        <article class="project">
+          <div class="project-image">
+            <img src="./images/project-tile-img/pomodoro-timer.png" width="1105" height="681" loading="lazy"
+              alt="Pomodoro Timer showing a 25 minute session with adjustable session and break lengths." />
+          </div>
+          <div class="project-story">
+            <h3>Pomodoro Timer</h3>
+            <p>A focus timer with adjustable work and break lengths. Its work-and-break cycle breaks long stretches of work into calm intervals.</p>
+            <p class="stack">React · Tailwind CSS</p>
+            <div class="project-links">
+              <a href="https://dwisatriow.github.io/pomodoro-timer/" target="_blank" rel="noopener">Open Pomodoro Timer <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/dwisatriow/pomodoro-timer" target="_blank" rel="noopener" aria-label="Pomodoro Timer source code">Source code</a>
             </div>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/arabic-for-kids" target="_blank">&lt; source
-              code &gt;</a>
-          </p>
-        </div>
-      </div>
+        </article>
+      </details>
+    </section>
 
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/markdown-previewer.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Markdown Previewer</h3>
-          <p class="project-desc">
-            A previewer that will render your markdown text into a nicely
-            formatted writings. Built with React and Sass.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/markdown-previewer/" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify react-icon" data-inline="false" data-icon="mdi:react"></span>
-            </div>
+    <section id="about" tabindex="-1" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <h2 id="about-title">About me</h2>
+        <p>I’m based in Depok, Indonesia. I started learning web development while studying electrical engineering
+          in college, and I’ve since worked on professional web projects.</p>
+        <dl class="skills">
+          <div>
+            <dt>Frontend</dt>
+            <dd>React, Next.js, TypeScript, Tailwind CSS</dd>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/markdown-previewer" target="_blank">&lt;
-              source code &gt;</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/javascript-calculator.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Javascript Calculator</h3>
-          <p class="project-desc">
-            A calculator built with JavaScript to do your basic calculation.
-            Built with React and Sass.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/javascript-calculator/" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify react-icon" data-inline="false" data-icon="mdi:react"></span>
-            </div>
+          <div>
+            <dt>Backend &amp; data</dt>
+            <dd>Node.js, PostgreSQL, Cloudflare Workers, Drizzle ORM</dd>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/javascript-calculator" target="_blank">&lt;
-              source code &gt;</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/quran-quotes-machine.png" />
-        </div>
-
-        <div class="project-desc-container survey-form">
-          <h3 class="project-name">Quran Quotes Machine</h3>
-          <p class="project-desc">
-            A quotes viewer that will pick some verses from the Quran. Built
-            with HTML, Sass, and jQuery.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/quran-quotes-machine" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify jquery-icon" data-inline="false" data-icon="bx:bxl-jquery"></span>
-            </div>
+          <div>
+            <dt>Testing &amp; tools</dt>
+            <dd>Vitest, Playwright, Docker, Git</dd>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/quran-quotes-machine" target="_blank">&lt;
-              source code &gt;</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/technical-documentation-page.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Technical Docs Page</h3>
-          <p class="project-desc">
-            A technical documentation page for mock React documentation. Built
-            with HTML, Sass, and JavaScript.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/technical-documentation-page"
-                target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify js-icon" data-inline="false" data-icon="bx:bxl-javascript"></span>
-            </div>
+          <div>
+            <dt>Design</dt>
+            <dd>Figma, Inkscape</dd>
           </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/technical-documentation-page"
-              target="_blank">&lt; source code &gt;</a>
-          </p>
-        </div>
+        </dl>
       </div>
+    </section>
 
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/product-landing-page.png" />
+    <section id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="container section-inner">
+        <div>
+          <h2 id="contact-title">Contact me</h2>
+          <p>Have a question or want to work together?</p>
         </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Product Landing Page</h3>
-          <p class="project-desc">
-            A product landing page for mock Notable tablet. Built with HTML,
-            Sass, and JavaScript.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/product-landing-page" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
+        <div>
+          <form id="contact-form" action="https://formspree.io/f/mknpdgjy" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+            <label for="email">Email</label>
+            <input type="email" id="email" name="_replyto" autocomplete="email" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button type="submit" id="contact-submit">
+              <span class="button-spinner" aria-hidden="true" hidden></span>
+              <span class="button-label">Send message</span>
             </button>
-            <div class="tech-icon">
-              <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-              <span class="iconify sass-icon" data-inline="false" data-icon="cib:sass-alt"></span>
-              <span class="iconify js-icon" data-inline="false" data-icon="bx:bxl-javascript"></span>
-            </div>
-          </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/product-landing-page" target="_blank">&lt;
-              source code &gt;</a>
-          </p>
+            <p id="contact-status" role="status" hidden></p>
+          </form>
+          <ul class="profile-links" aria-label="Social profiles">
+            <li><a href="https://github.com/dwisatriow" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/dwisatriow/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
         </div>
       </div>
-
-      <!-- <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/survey-form.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Survey Form</h3>
-          <p class="project-desc">
-            A survey form for receiving feedback of mock Kesan note app. Built
-            with HTML and CSS.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/survey-form" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-              <span class="iconify css-icon" data-inline="false" data-icon="bx:bxl-css3"></span>
-            </div>
-          </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/survey-form" target="_blank">&lt; source
-              code &gt;</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="project-tile img-tile">
-        <div class="project-img">
-          <img src="./images/project-tile-img/tribute-page.png" />
-        </div>
-
-        <div class="project-desc-container">
-          <h3 class="project-name">Tribute Page</h3>
-          <p class="project-desc">
-            A tribute page to Muhammad ibn Musa al-Khwarizmi, The Father of
-            Algebra. Built with HTML and CSS.
-          </p>
-          <div class="preview-and-tech-container">
-            <button class="preview-live-button">
-              <a class="preview-live-link" href="https://dwisatriow.github.io/tribute-page" target="_blank">
-                View live
-              </a>
-              <span class="iconify button-arrow" data-inline="false" data-icon="bi:arrow-right-short"></span>
-            </button>
-            <div class="tech-icon">
-              <span class="iconify html-icon" data-inline="false" data-icon="icomoon-free:html-five"></span>
-              <span class="iconify css-icon" data-inline="false" data-icon="bx:bxl-css3"></span>
-            </div>
-          </div>
-          <p>
-            <a class="source-code-link" href="https://github.com/dwisatriow/tribute-page" target="_blank">&lt; source
-              code &gt;</a>
-          </p>
-        </div>
-      </div> -->
-    </div>
-
-    <!-- Contact -->
-    <div id="contact">
-      <div id="contact-me">
-        <h2>Contact Me</h2>
-        <p>Have a question or want to work together?</p>
-      </div>
-
-      <form id="contact-form" action="https://formspree.io/f/mknpdgjy" method="POST">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Name" required />
-
-        <label for="email">Email</label>
-        <input type="email" id="email" name="_replyto" placeholder="Email" required />
-
-        <label for="message">Any comments or suggestions?</label>
-        <textarea id="message" name="message" row="5" col="100" placeholder="Your message" required></textarea>
-
-        <input type="submit" id="submit" value="Send" />
-      </form>
-
-      <p id="find-me">Find me on:</p>
-      <ul id="profile-links">
-        <li>
-          <a id="profile-link" href="https://codepen.io/dwisatriow" target="_blank">
-            <span id="codepen-icon" class="iconify" data-inline="false" data-icon="ant-design:codepen-outlined"></span>
-          </a>
-        </li>
-        <li>
-          <a id="profile-link" href="https://web.facebook.com/dwisatrioow/" target="_blank">
-            <span id="facebook-icon" class="iconify" data-inline="false" data-icon="akar-icons:facebook-fill"></span>
-          </a>
-        </li>
-        <li>
-          <a id="profile-link" href="https://www.linkedin.com/in/dwisatriow/" target="_blank">
-            <span id="linkedin-icon" class="iconify" data-inline="false" data-icon="ant-design:linkedin-filled"></span>
-          </a>
-        </li>
-        <li>
-          <a id="profile-link" href="https://twitter.com/dwisatriow" target="_blank">
-            <span id="twitter-icon" class="iconify" data-inline="false" data-icon="akar-icons:twitter-fill"></span>
-          </a>
-        </li>
-        <li>
-          <a id="profile-link" href="https://github.com/dwisatriow" target="_blank">
-            <span id="github-icon" class="iconify" data-inline="false" data-icon="akar-icons:github-fill"></span>
-          </a>
-        </li>
-      </ul>
-    </div>
+    </section>
   </main>
-
-  <!-- Footer -->
-  <div id="footer-container">
-    <footer>
-      <h2>Thanks for visiting</h2>
-      <p>Dwi Satrio W. © 2025</p>
-    </footer>
-  </div>
+  <footer>
+    <div class="container">Dwi Satrio W. © 2026</div>
+  </footer>
 </body>
 
 </html>
