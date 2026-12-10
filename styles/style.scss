@@ -306,6 +306,7 @@ a {
     border-radius: 50%;
     animation: button-spin 0.7s linear infinite;
   }
+  #contact-status { margin-top: 1rem; }
   :focus-visible { outline-color: $mint; }
 }
 

@@ -352,6 +352,8 @@ a {
     border-radius: 50%;
     -webkit-animation: button-spin 0.7s linear infinite;
     animation: button-spin 0.7s linear infinite; }
+  #contact-form #contact-status {
+    margin-top: 1rem; }
   #contact-form :focus-visible {
     outline-color: #a2d6ca; }
 

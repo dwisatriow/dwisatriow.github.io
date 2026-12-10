@@ -37,7 +37,7 @@ const contactForm = document.getElementById('contact-form')
 const submitButton = document.getElementById('contact-submit')
 const submitLabel = submitButton.querySelector('.button-label')
 const submitSpinner = submitButton.querySelector('.button-spinner')
-const submittedKey = 'contact-form-submitted'
+const contactStatus = document.getElementById('contact-status')
 
 function setSubmitting(isSubmitting) {
   submitButton.disabled = isSubmitting
@@ -45,21 +45,43 @@ function setSubmitting(isSubmitting) {
   submitLabel.textContent = isSubmitting ? 'Sending…' : 'Send message'
 }
 
-contactForm.addEventListener('submit', () => {
-  try {
-    sessionStorage.setItem(submittedKey, 'true')
-  } catch {}
-  setSubmitting(true)
-})
+function setStatus(message) {
+  contactStatus.textContent = message
+  contactStatus.hidden = !message
+}
 
-window.addEventListener('pageshow', () => {
-  let wasSubmitted = false
+contactForm.addEventListener('submit', async event => {
+  // Without fetch, fall back to the native POST to Formspree.
+  if (!window.fetch) {
+    setSubmitting(true)
+    return
+  }
+
+  event.preventDefault()
+  setStatus('')
+  setSubmitting(true)
+
   try {
-    wasSubmitted = sessionStorage.getItem(submittedKey) === 'true'
-    sessionStorage.removeItem(submittedKey)
-  } catch {}
-  if (wasSubmitted) {
+    const response = await fetch(contactForm.action, {
+      method: contactForm.method,
+      body: new FormData(contactForm),
+      headers: { Accept: 'application/json' },
+    })
+    if (!response.ok) throw new Error(`Formspree responded ${response.status}`)
+
+    // Only clear the fields once delivery is confirmed.
     contactForm.reset()
+    setStatus('Thanks for your message — it has been sent.')
+  } catch {
+    // Leave the fields untouched so an unsent message is not lost.
+    setStatus(
+      "Sorry, your message couldn't be sent. Please try again — your message is still here.",
+    )
+  } finally {
     setSubmitting(false)
   }
 })
+
+// A bfcache restore can revive the disabled button; re-enable it without
+// touching the fields, which may hold an unsent message.
+window.addEventListener('pageshow', () => setSubmitting(false))
