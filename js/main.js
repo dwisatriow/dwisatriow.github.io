@@ -41,6 +41,11 @@ const contactStatus = document.getElementById('contact-status')
 
 function setSubmitting(isSubmitting) {
   submitButton.disabled = isSubmitting
+  // Lock the fields while sending so edits made in flight cannot be
+  // erased by resetting the form when the response arrives.
+  contactForm
+    .querySelectorAll('input, textarea')
+    .forEach(field => { field.disabled = isSubmitting })
   submitSpinner.hidden = !isSubmitting
   submitLabel.textContent = isSubmitting ? 'Sending…' : 'Send message'
 }
@@ -59,12 +64,15 @@ contactForm.addEventListener('submit', async event => {
 
   event.preventDefault()
   setStatus('')
+  // Capture the values before setSubmitting locks the fields; FormData
+  // omits disabled controls.
+  const body = new FormData(contactForm)
   setSubmitting(true)
 
   try {
     const response = await fetch(contactForm.action, {
       method: contactForm.method,
-      body: new FormData(contactForm),
+      body,
       headers: { Accept: 'application/json' },
     })
     if (!response.ok) throw new Error(`Formspree responded ${response.status}`)
