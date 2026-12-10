@@ -5,6 +5,7 @@ $accent: #285966;
 $rule: #b4c6d1;
 $mint: #a2d6ca;
 $mobile: 42rem;
+$header-height: 3.75rem;
 
 * { box-sizing: border-box; }
 
@@ -67,7 +68,7 @@ a {
   justify-content: space-between;
 }
 
-.header-inner { min-height: 3.75rem; }
+.header-inner { min-height: $header-height; }
 #home-link { color: $ink; font-size: 1.65rem; text-decoration: none; }
 #navbar { gap: 1.5rem; }
 
@@ -306,6 +307,9 @@ footer {
 @media (max-width: $mobile) {
   .container { width: calc(100% - 2.5rem); }
   .header-inner { flex-wrap: wrap; }
+  // Keep the top row at $header-height when the wrapped nav adds a second row.
+  #home-link, #menu-button { min-height: $header-height; }
+  #home-link { display: inline-flex; align-items: center; }
   #navbar { gap: 0.65rem; }
   #menu-button:not([hidden]) + #navbar {
     width: 100%;

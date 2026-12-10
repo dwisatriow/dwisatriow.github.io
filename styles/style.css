@@ -358,6 +358,11 @@ footer {
     width: calc(100% - 2.5rem); }
   .header-inner {
     flex-wrap: wrap; }
+  #home-link, #menu-button {
+    min-height: 3.75rem; }
+  #home-link {
+    display: inline-flex;
+    align-items: center; }
   #navbar {
     gap: 0.65rem; }
   #menu-button:not([hidden]) + #navbar {
