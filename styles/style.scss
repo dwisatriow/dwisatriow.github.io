@@ -48,6 +48,8 @@ a {
   outline-offset: 4px;
 }
 
+::selection { background: $mint; color: $ink; }
+
 .container {
   width: calc(100% - 3rem);
   max-width: 62rem;
@@ -69,7 +71,14 @@ a {
 }
 
 .header-inner { min-height: $header-height; }
-#home-link { color: $ink; font-size: 1.65rem; text-decoration: none; }
+#home-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: $header-height;
+  color: $ink;
+  font-size: 1.65rem;
+  text-decoration: none;
+}
 #navbar { gap: 1.5rem; }
 
 #navbar a, #menu-button {
@@ -85,7 +94,14 @@ a {
   &:hover { text-decoration: underline; }
 }
 
-#menu-button { min-width: 44px; justify-content: center; background: transparent; border: 0; }
+#menu-button {
+  min-width: 44px;
+  justify-content: center;
+  background: transparent;
+  border: 0;
+
+  &:hover { text-decoration: underline; }
+}
 
 #hero-section { background: $wash; }
 
@@ -263,6 +279,7 @@ a {
     border-radius: 4px;
     color: $ink;
     background: $paper;
+    caret-color: $accent;
   }
   textarea { resize: vertical; }
   button {
@@ -277,6 +294,7 @@ a {
     color: $ink;
     background: $mint;
 
+    &:hover:not(:disabled) { background: darken($mint, 10%); }
     &:disabled { opacity: 0.65; cursor: wait; }
   }
   .button-spinner {
@@ -308,13 +326,14 @@ footer {
   .container { width: calc(100% - 2.5rem); }
   .header-inner { flex-wrap: wrap; }
   // Keep the top row at $header-height when the wrapped nav adds a second row.
-  #home-link, #menu-button { min-height: $header-height; }
-  #home-link { display: inline-flex; align-items: center; }
+  #menu-button { min-height: $header-height; }
   #navbar { gap: 0.65rem; }
+  // Wrap instead of overflowing on narrow phones.
   #menu-button:not([hidden]) + #navbar {
     width: 100%;
+    flex-wrap: wrap;
     justify-content: flex-start;
-    gap: 1.75rem;
+    gap: 0.25rem 1.25rem;
     border-top: 1px solid $rule;
   }
   .hero-inner {
