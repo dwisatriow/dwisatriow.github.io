@@ -16,7 +16,7 @@ Give hiring teams a way to evaluate Rio’s software engineering work and get in
 
 ## Positioning
 
-Rio is a software engineer who specializes in frontend development with React and Next.js. He is taking on more full-stack work and has an interest in product design. The portfolio supports that introduction with public demos and source repositories that visitors can inspect directly.
+Rio is a software engineer who specializes in frontend development with React and Next.js. He is taking on more full-stack work and also does hands-on UI/UX design. The portfolio supports that introduction with public demos and source repositories that visitors can inspect directly.
 
 ## Capabilities and Constraints
 
