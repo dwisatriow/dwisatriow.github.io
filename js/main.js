@@ -39,13 +39,15 @@ const submitLabel = submitButton.querySelector('.button-label')
 const submitSpinner = submitButton.querySelector('.button-spinner')
 const contactStatus = document.getElementById('contact-status')
 
-function setSubmitting(isSubmitting) {
+function setSubmitting(isSubmitting, lockFields = true) {
   submitButton.disabled = isSubmitting
   // Lock the fields while sending so edits made in flight cannot be
-  // erased by resetting the form when the response arrives.
+  // erased by resetting the form when the response arrives. The native
+  // POST fallback passes lockFields: false — disabled controls are
+  // omitted from the submission, so the fields must stay enabled there.
   contactForm
     .querySelectorAll('input, textarea')
-    .forEach(field => { field.disabled = isSubmitting })
+    .forEach(field => { field.disabled = isSubmitting && lockFields })
   submitSpinner.hidden = !isSubmitting
   submitLabel.textContent = isSubmitting ? 'Sending…' : 'Send message'
 }
@@ -56,9 +58,11 @@ function setStatus(message) {
 }
 
 contactForm.addEventListener('submit', async event => {
-  // Without fetch, fall back to the native POST to Formspree.
+  // Without fetch, fall back to the native POST to Formspree. Keep the
+  // fields enabled so the browser includes them in the submission;
+  // only the button is locked, against a double submit.
   if (!window.fetch) {
-    setSubmitting(true)
+    setSubmitting(true, false)
     return
   }
 
