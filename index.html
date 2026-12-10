@@ -162,7 +162,10 @@
             <input type="email" id="email" name="_replyto" autocomplete="email" required />
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
-            <button type="submit">Send message</button>
+            <button type="submit" id="contact-submit">
+              <span class="button-spinner" aria-hidden="true" hidden></span>
+              <span class="button-label">Send message</span>
+            </button>
           </form>
           <ul class="profile-links" aria-label="Social profiles">
             <li><a href="https://github.com/dwisatriow" target="_blank" rel="noopener">GitHub</a></li>

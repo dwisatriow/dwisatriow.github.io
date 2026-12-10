@@ -243,6 +243,9 @@ a {
   }
   textarea { resize: vertical; }
   button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
     justify-self: start;
     min-height: 44px;
     padding: 0.45rem 1rem;
@@ -250,6 +253,17 @@ a {
     border-radius: 4px;
     color: $ink;
     background: $mint;
+
+    &:disabled { opacity: 0.65; cursor: wait; }
+  }
+  .button-spinner {
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid rgba($ink, 0.35);
+    border-top-color: $ink;
+    border-radius: 50%;
+    animation: button-spin 0.7s linear infinite;
   }
   :focus-visible { outline-color: $mint; }
 }
@@ -294,7 +308,10 @@ footer {
   .project { padding-block: 1.75rem; }
 }
 
+@keyframes button-spin { to { transform: rotate(360deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .archive > summary::before { transition: none; }
+  .button-spinner { animation: none; }
 }

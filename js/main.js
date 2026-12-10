@@ -32,3 +32,34 @@ document.getElementById('header').addEventListener('click', event => {
 
 mobile.addEventListener('change', syncNavigation)
 syncNavigation()
+
+const contactForm = document.getElementById('contact-form')
+const submitButton = document.getElementById('contact-submit')
+const submitLabel = submitButton.querySelector('.button-label')
+const submitSpinner = submitButton.querySelector('.button-spinner')
+const submittedKey = 'contact-form-submitted'
+
+function setSubmitting(isSubmitting) {
+  submitButton.disabled = isSubmitting
+  submitSpinner.hidden = !isSubmitting
+  submitLabel.textContent = isSubmitting ? 'Sending…' : 'Send message'
+}
+
+contactForm.addEventListener('submit', () => {
+  try {
+    sessionStorage.setItem(submittedKey, 'true')
+  } catch {}
+  setSubmitting(true)
+})
+
+window.addEventListener('pageshow', () => {
+  let wasSubmitted = false
+  try {
+    wasSubmitted = sessionStorage.getItem(submittedKey) === 'true'
+    sessionStorage.removeItem(submittedKey)
+  } catch {}
+  if (wasSubmitted) {
+    contactForm.reset()
+    setSubmitting(false)
+  }
+})
